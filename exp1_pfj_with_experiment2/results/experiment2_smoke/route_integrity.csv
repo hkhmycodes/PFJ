@@ -1,0 +1,3 @@
+n,trial,k,q,d,union_edges,factors_connected,factors_edge_disjoint,union_regular,routes_checked,loop_violations,no_progress_violations,potential_bound_violations,plane_membership_violations,cross_plane_edge_overlap_violations,all_route_checks_passed
+50,0,2,3,6,150,True,True,True,1960,0,0,0,0,0,True
+50,1,2,3,6,150,True,True,True,1960,0,0,0,0,0,True

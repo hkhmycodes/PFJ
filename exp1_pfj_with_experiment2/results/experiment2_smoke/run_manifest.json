@@ -1,0 +1,60 @@
+{
+  "experiment": "Experiment 2: Proactive Multi-Plane Potential Routing quality",
+  "software": {
+    "python": "3.14.7",
+    "networkx": "3.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "parameters": {
+    "sizes": [
+      50
+    ],
+    "total_degree_d": 6,
+    "planes_K": 2,
+    "factor_degree_q": 3,
+    "m_values": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "repeats": 2,
+    "source_samples": 5,
+    "master_seed": 20261217,
+    "max_factor_attempts": 100000
+  },
+  "seed_compatibility": {
+    "conventional_rrg_offset": 101,
+    "random_factor_pfj_offset": 303,
+    "source_sample_offset": 404,
+    "note": "RRG and RandomFactors PFJ use the same seed derivation offsets as Experiment 1 v2; exact graph replay requires the same generator and NetworkX versions."
+  },
+  "reference_tree_method": "For each plane, generate m_max BFS spanning trees with distinct uniformly shuffled roots and independently randomized neighbor visitation orders. Requested m values use nested prefixes of the same tree sequence.",
+  "potential_definition": "Phi_m(v,t) = min_{j=1..m} d_Tj(v,t).",
+  "forwarding_rule": "At each node choose a neighbor with strictly smaller potential; among descending neighbors choose minimum potential, with stable flow-specific tie-breaking.",
+  "comparators": {
+    "plane_shortest_path": "Exact shortest path within the plane containing the MPPR route.",
+    "pfj_union_shortest_path": "Exact shortest path in the same PFJ union graph; valid denominator for fabric-level stretch.",
+    "conventional_rrg_shortest_path": "Mean shortest-path baseline on a separate conventional RRG sample; reported as a topology-level reference, not a per-pair stretch denominator."
+  },
+  "statistical_unit": "Each independently generated graph trial is the replicate. Source-destination pairs within a graph are not treated as independent replicates.",
+  "metric_notes": {
+    "stretch_vs_plane_shortest": "MPPR route hops divided by exact shortest-path hops in the same plane.",
+    "stretch_vs_pfj_union_shortest": "MPPR route hops divided by exact shortest-path hops in the same PFJ union graph.",
+    "best_plane_oracle": "Minimum route length across all planes for each pair; an oracle bound, not the hash-selected forwarding policy.",
+    "hash_selected_plane": "A deterministic flow-stable hash chooses one plane per source-destination pair, independent of m.",
+    "potential_bound": "Every generated route must have hops <= Phi_m(source,destination); checked for every route."
+  },
+  "outputs": [
+    "per_plane_metrics.csv",
+    "pair_summary.csv",
+    "tree_manifest.csv",
+    "sampling_stats.csv",
+    "route_integrity.csv",
+    "summary_metrics.csv (created by summarize_experiment2.py)",
+    "pair_details.csv (only with --save-pairs)"
+  ],
+  "elapsed_seconds": 0.5152527000000191,
+  "scope_warning": "This experiment evaluates route quality on generated graphs. It does not measure control-plane message overhead, congestion-aware forwarding, or Mininet data-plane behavior."
+}
