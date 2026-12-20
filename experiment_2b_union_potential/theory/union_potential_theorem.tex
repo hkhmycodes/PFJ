@@ -1,0 +1,85 @@
+\subsection{Union-Potential forwarding}
+\label{subsec:union-potential}
+
+Let $G=(V,E)$ be a PFJ fabric with connected spanning planes
+$G_i=(V,E_i)$ whose edge sets partition $E$. For every plane $i$, let
+$T_{i,1},\ldots,T_{i,m}$ be spanning reference trees with
+$E(T_{i,j})\subseteq E_i$. For destination $t$, define the union potential
+\begin{equation}
+\Phi_U(v,t)=\min_{1\leq i\leq K}\min_{1\leq j\leq m}
+\operatorname{dist}_{T_{i,j}}(v,t).
+\label{eq:union-potential}
+\end{equation}
+The admissible next-hop set is
+\begin{equation}
+\mathcal A_U(v,t)=\{u\in N_G(v):\Phi_U(u,t)<\Phi_U(v,t)\}.
+\label{eq:union-admissible}
+\end{equation}
+A forwarding rule may choose any member of this set. In particular, a
+steepest rule chooses a minimum-potential member, whereas a flow-hash rule
+may choose among all admissible members using a stable per-flow hash.
+
+\begin{lemma}[Existence of a descending neighbor]
+\label{lem:union-descending}
+For every $v\neq t$, the set $\mathcal A_U(v,t)$ is nonempty.
+\end{lemma}
+\begin{proof}
+Choose a reference tree $T^*=T_{i^*,j^*}$ attaining the finite minimum in
+\eqref{eq:union-potential}. Let $u$ be the first neighbor after $v$ on the
+unique $v$--$t$ path in $T^*$. Since $T^*$ is a spanning subgraph of the
+physical union, $(v,u)\in E$. Moreover,
+\[
+\operatorname{dist}_{T^*}(u,t)
+=\operatorname{dist}_{T^*}(v,t)-1
+=\Phi_U(v,t)-1.
+\]
+Taking the minimum over all reference trees at $u$ gives
+\[
+\Phi_U(u,t)\leq\operatorname{dist}_{T^*}(u,t)
+<\Phi_U(v,t),
+\]
+which proves the claim.
+\end{proof}
+
+\begin{theorem}[Loop freedom and guaranteed delivery]
+\label{thm:union-loop-free}
+Assume that all switches use the same destination $t$, the same reference-tree
+collection, and a consistent topology epoch. If every forwarding hop from
+$v$ to $u$ satisfies $u\in\mathcal A_U(v,t)$, then every packet reaches $t$
+without visiting a vertex more than once. The route length $L(s,t)$ obeys
+\begin{equation}
+L(s,t)\leq\Phi_U(s,t).
+\label{eq:union-hop-bound}
+\end{equation}
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:union-descending}, every non-destination vertex has at
+least one admissible next hop. Each chosen hop decreases the non-negative
+integer potential by at least one. Since every reference tree spans $V$,
+$\Phi_U(v,t)=0$ holds if and only if $v=t$. Hence the forwarding process
+cannot terminate at any other vertex and must reach $t$ after at most
+$\Phi_U(s,t)$ hops. A directed forwarding cycle would require the potential
+to return to a previously visited value, contradicting strict decrease.
+\end{proof}
+
+\begin{proposition}[Nested-tree potential monotonicity]
+If the tree sets are nested as $m$ increases, then
+$\Phi_U^{(m+1)}(v,t)\leq\Phi_U^{(m)}(v,t)$ for every $v,t$. This statement
+concerns the potential and its hop-count upper bound only; it does not imply
+that a particular greedy or flow-hash route has non-increasing realized
+length as $m$ grows.
+\end{proposition}
+
+\begin{remark}[No edge-disjointness guarantee]
+Union-Potential forwarding can traverse edges from different planes. Its
+loop-freedom theorem does not imply that routes produced for different flows
+are edge-disjoint. Experiment~2B therefore measures pairwise edge overlap,
+edge-disjoint flow-pair fraction, distinct route count, and plane transitions.
+\end{remark}
+
+\begin{remark}[Epoch consistency]
+The theorem is a static-epoch guarantee. During topology changes, switches
+must use mutually consistent tree labels, for example through versioned
+labels and an epoch-safe transition. Strict decrease under stale or mixed
+epochs is not guaranteed by this theorem.
+\end{remark}

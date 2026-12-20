@@ -1,0 +1,59 @@
+{
+  "experiment": "Experiment 2B: Union-Potential MPPR",
+  "software": {
+    "python": "3.14.7",
+    "networkx": "3.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "previous_experiment2_networkx": "3.7",
+  "exact_topology_replay_version_match": true,
+  "parameters": {
+    "sizes": [
+      50
+    ],
+    "degree_d": 6,
+    "planes_K": 2,
+    "factor_degree_q": 3,
+    "m_values": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "repeats": 2,
+    "source_samples": 5,
+    "flows_per_pair_union_algorithms": 2,
+    "master_seed": 20261217,
+    "max_factor_attempts": 100000
+  },
+  "seed_derivation": {
+    "pfj_offset": 303,
+    "source_offset": 404,
+    "tree_base_offset": 50501,
+    "plane_tree_offset": 1009
+  },
+  "union_potential": "Phi_U(v,t)=min_{i=1..K} min_{j=1..m} d_{T_i,j}(v,t)",
+  "forwarding_condition": "At every hop choose u in N_G(v) with Phi_U(u,t)<Phi_U(v,t).",
+  "policies": {
+    "union_steepest": "minimum-potential descending neighbor, stable hash for ties",
+    "union_flow_hash": "stable flow-specific hash over all strictly descending neighbors",
+    "plane_locked": "one route in each factor, original Experiment-2 plane potential"
+  },
+  "metrics": {
+    "stretch": "route_hops / exact shortest-path hops in the same PFJ union",
+    "plane_transitions": "changes in plane label between consecutive path edges",
+    "edge_overlap": "pairwise Jaccard of undirected edge sets among routes for a pair",
+    "statistical_unit": "independent PFJ graph trial; pairs and flow IDs are aggregated within each graph"
+  },
+  "outputs": [
+    "replicate_metrics.csv",
+    "summary_metrics.csv",
+    "route_integrity.csv",
+    "tree_manifest.csv",
+    "sampling_stats.csv",
+    "pair_details.csv (optional)"
+  ],
+  "elapsed_seconds": 2.1653885000000628,
+  "scope_warning": "No control-plane overhead, congestion feedback, packet-level or Mininet performance is measured."
+}
