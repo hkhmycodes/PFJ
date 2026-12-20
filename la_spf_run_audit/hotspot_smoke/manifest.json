@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-20T04:26:50Z",
+  "python": "3.8.5 (default, Jul 28 2020, 12:59:40) \n[GCC 9.3.0]",
+  "platform": "Linux-5.4.0-42-generic-x86_64-with-glibc2.29",
+  "networkx": "3.1",
+  "parameters": {
+    "switches": 30,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "classes": 4,
+    "trees_per_plane": 8,
+    "flows": 6,
+    "pairs_file": "hotspot_pairs.csv",
+    "repeats": 2,
+    "seed": 20261219,
+    "bw": 100.0,
+    "delay": "1ms",
+    "max_queue_size": 100,
+    "duration": 10,
+    "ping_count": 20,
+    "flow_demand_mbps": 90.0,
+    "route_epsilon": 1.5,
+    "stretch_cap": 1.25,
+    "iperf_port": 5201,
+    "out": "hotspot_smoke",
+    "validate_only": false
+  },
+  "topology": {
+    "factor_attempts": [
+      1,
+      432
+    ],
+    "nodes": 30,
+    "edges": 90,
+    "degree": 6,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "connected": true,
+    "edge_disjoint_factors": true
+  },
+  "method_notes": {
+    "topology": "Sequential rejection-sampled edge-disjoint connected q-regular factors.",
+    "ecmp_baseline": "Four deterministic per-flow tie-break classes over shortest-path next-hop DAGs; not an OVS SELECT group.",
+    "shortest_path_4_control": "Four preinstalled shortest-path arborescences with class 0 selected for every flow; matches the four-class forwarding-table size of MPPR/LA-SPF.",
+    "mppr": "Original four plane-potential destination-rooted arborescences with cyclic class assignment.",
+    "la_spf_mppr4": "Class 0 is an exact shortest-path arborescence; classes 1..3 are positive-weight plane-aware Dijkstra arborescences. The ingress greedily reserves a class using projected directed-link load under a hard stretch cap. The class remains fixed for the flow lifetime.",
+    "control_plane": "Central offline route computation and static OpenFlow 1.3 rule installation; no distributed control-plane convergence is measured.",
+    "scope": "Mininet/OVS emulation, not hardware-switch performance. Throughput is measured without concurrent ping; idle RTT is measured afterwards. Fixed-size FCT is omitted until transfer completion accounting is validated."
+  }
+}

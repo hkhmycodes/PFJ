@@ -1,0 +1,4 @@
+policy,classes,mean_hops,mean_stretch,class_pair_edge_disjoint_fraction,mean_pairwise_edge_overlap
+shortest_path,1,1.731578947368421,1.0,,
+ecmp4,4,1.731578947368421,1.0,0.275,0.7191520467836258
+mppr4,4,2.211842105263158,1.33125,0.7464912280701754,0.22437865497076023

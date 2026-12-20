@@ -1,0 +1,2 @@
+source_destination_pairs,primary_path_edge_failure_cases,cases_with_any_precomputed_alternative,single_primary_edge_failure_coverage_pct,coverage_within_stretch_cap_pct,pairs_with_fully_edge_disjoint_backup_pct,mean_best_backup_stretch_when_available,stretch_cap,epsilon
+870,1764,1267,71.82539682539682,57.709750566893426,60.0,1.0945803735858985,1.25,1.5

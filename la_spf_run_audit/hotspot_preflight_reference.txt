@@ -1,0 +1,20 @@
+[1/4] Generating PFJ graph and five routing policies (including SPF-4 state control)...
+  graph: N=30, E=90, degree=6
+  factor rejection attempts: [1, 432]
+  shortest_path: mean stretch=1.000, mean hops=2.028, edge-disjoint class-pair fraction=
+  shortest_path_4: mean stretch=1.000, mean hops=2.028, edge-disjoint class-pair fraction=0.2735632183908046
+  ecmp4: mean stretch=1.000, mean hops=2.028, edge-disjoint class-pair fraction=0.28639846743295017
+  mppr4: mean stretch=1.330, mean hops=2.599, edge-disjoint class-pair fraction=0.7300766283524904
+  la_spf_mppr4: mean stretch=1.039, mean hops=2.121, edge-disjoint class-pair fraction=0.3913793103448276
+  fixed-matrix preflight:
+    pairs=[(9, 11), (15, 0), (27, 12), (8, 16), (10, 2), (18, 13)]
+    LA-SPF classes=[0, 0, 1, 0, 1, 0]
+    shortest-path projected overload links=4, peak utilization=1.800
+    LA-SPF projected overload links=0, peak utilization=0.900, mean stretch=1.000
+    flow 9->11: class 0, path=[9, 26, 11], stretch=1.000
+    flow 15->0: class 0, path=[15, 13, 8, 0], stretch=1.000
+    flow 27->12: class 1, path=[27, 3, 21, 12], stretch=1.000
+    flow 8->16: class 0, path=[8, 27, 20, 16], stretch=1.000
+    flow 10->2: class 1, path=[10, 27, 23, 2], stretch=1.000
+    flow 18->13: class 0, path=[18, 10, 13], stretch=1.000
+Validation completed. Artifacts written to: /mnt/data/la_spf_run_audit/hotspot_validation_final

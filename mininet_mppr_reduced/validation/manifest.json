@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-12-19T01:47:01Z",
+  "python": "3.8.5 (default, Jul 28 2020, 12:59:40) \n[GCC 9.3.0]",
+  "platform": "Linux-5.4.0-42-generic-x86_64-with-glibc2.29",
+  "networkx": "3.1",
+  "parameters": {
+    "switches": 20,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "classes": 4,
+    "trees_per_plane": 8,
+    "flows": 6,
+    "repeats": 3,
+    "seed": 20261219,
+    "bw": 100.0,
+    "delay": "1ms",
+    "duration": 8,
+    "ping_count": 80,
+    "fct_mb": 16,
+    "iperf_port": 5201,
+    "out": "validation",
+    "validate_only": true
+  },
+  "topology": {
+    "factor_attempts": [
+      1,
+      27
+    ],
+    "nodes": 20,
+    "edges": 60,
+    "degree": 6,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "connected": true,
+    "edge_disjoint_factors": true
+  },
+  "method_notes": {
+    "topology": "Sequential rejection-sampled edge-disjoint connected q-regular factors.",
+    "ecmp_baseline": "Four deterministic per-flow tie-break classes over shortest-path next-hop DAGs; not an OVS SELECT group.",
+    "mppr": "Four preinstalled destination-rooted arborescences; each class uses one fixed plane potential and strictly descending union edges.",
+    "control_plane": "Central offline route computation and static OpenFlow 1.3 rule installation; no distributed control-plane convergence is measured.",
+    "scope": "Mininet/OVS emulation, not hardware-switch performance or failure-recovery evaluation."
+  }
+}

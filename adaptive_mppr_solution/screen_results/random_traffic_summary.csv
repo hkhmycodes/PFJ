@@ -1,0 +1,5 @@
+algorithm,trials,mean_max_directed_utilization,workloads_with_any_overloaded_directed_link_pct,mean_over_capacity_directed_links,mean_sum_squared_directed_utilization,mean_total_hops,mean_stretch,flows_assigned_to_nonprimary_classes,workloads_using_any_nonprimary_class_pct
+shortest,500,1.0368,15.2,0.162,10.07154,12.11,1.0,0,0.0
+ecmp_cyclic,500,1.0548,17.0,0.178,10.103940000000001,12.11,1.0,2250,100.0
+current_mppr_cyclic,500,1.188,32.0,0.382,13.243500000000001,15.586,1.338111111111111,2250,100.0
+la_spf_mppr,500,0.9630000000000001,7.0,0.072,9.925740000000001,12.11,1.0,44,8.4

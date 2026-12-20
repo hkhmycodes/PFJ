@@ -1,0 +1,18 @@
+{
+  "topology_nodes": 30,
+  "topology_edges": 90,
+  "topology_seed": 20261219,
+  "networkx_version": "3.6.1",
+  "trials": 500,
+  "flows_per_trial": 6,
+  "traffic_seed": 920261220,
+  "demand_mbps": 90.0,
+  "capacity_mbps": 100.0,
+  "epsilon": 1.5,
+  "stretch_cap": 1.25,
+  "factor_attempts": [
+    1,
+    432
+  ],
+  "interpretation": "Graph-level route-load screen only; not Mininet throughput evidence."
+}

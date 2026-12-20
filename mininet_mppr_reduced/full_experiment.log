@@ -1,0 +1,28 @@
+[1/4] Generating PFJ graph and precomputing routes...
+  graph: N=30, E=90, degree=6
+  factor rejection attempts: [1, 432]
+  shortest_path: mean stretch=1.000, mean hops=2.028, edge-disjoint class-pair fraction=
+  ecmp4: mean stretch=1.000, mean hops=2.028, edge-disjoint class-pair fraction=0.28639846743295017
+  mppr4: mean stretch=1.331, mean hops=2.603, edge-disjoint class-pair fraction=0.7296934865900383
+[2/4] Starting Mininet/OVS topology...
+[3/4] Running policy comparisons...
+  shortest_path, repeat 1/3, pairs=6
+    aggregate=555.6 Mbit/s, p95 RTT=400.0, mean FCT=1.36473607033336 s, max link util=91.8%
+  shortest_path, repeat 2/3, pairs=6
+    aggregate=552.0 Mbit/s, p95 RTT=386.05, mean FCT=1.491604054833336 s, max link util=91.3%
+  shortest_path, repeat 3/3, pairs=6
+    aggregate=547.7 Mbit/s, p95 RTT=376.0, mean FCT=1.4797374739999707 s, max link util=90.0%
+  ecmp4, repeat 1/3, pairs=6
+    aggregate=551.5 Mbit/s, p95 RTT=388.05, mean FCT=1.404751476666661 s, max link util=90.8%
+  ecmp4, repeat 2/3, pairs=6
+    aggregate=551.0 Mbit/s, p95 RTT=386.0, mean FCT=1.4380087306666383 s, max link util=91.0%
+  ecmp4, repeat 3/3, pairs=6
+    aggregate=550.2 Mbit/s, p95 RTT=376.0, mean FCT=1.459463668333342 s, max link util=90.2%
+  mppr4, repeat 1/3, pairs=6
+    aggregate=544.6 Mbit/s, p95 RTT=394.05, mean FCT=1.4521843633333447 s, max link util=89.9%
+  mppr4, repeat 2/3, pairs=6
+    aggregate=443.3 Mbit/s, p95 RTT=374.0, mean FCT=1.8640430094999754 s, max link util=85.8%
+  mppr4, repeat 3/3, pairs=6
+    aggregate=447.2 Mbit/s, p95 RTT=536.45, mean FCT=1.760930574666683 s, max link util=90.0%
+[4/4] Completed.
+Results: /home/mininet/mininet_mppr_reduced/results_mininet_full
