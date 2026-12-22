@@ -1,0 +1,330 @@
+{
+  "source_run_created_utc": "2026-12-21T03:50:45Z",
+  "parameters": {
+    "switches": 30,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "classes": 4,
+    "trees_per_plane": 8,
+    "pairs_file": null,
+    "seed": 20261219,
+    "bw": 100.0,
+    "delay": "1ms",
+    "max_queue_size": 100,
+    "duration": 10,
+    "repeats": 5,
+    "failure_repeats": 5,
+    "flow_demand_mbps": 90.0,
+    "route_epsilon": 1.5,
+    "stretch_cap": 1.25,
+    "iperf_port": 5201,
+    "failure_duration": 15,
+    "failure_warmup": 3.0,
+    "ping_interval": 0.05,
+    "out": "pff_main",
+    "validate_only": false,
+    "skip_failure_test": false,
+    "skip_mppr4": false,
+    "skip_select_live": false
+  },
+  "topology": {
+    "factor_attempts": [
+      1,
+      432
+    ],
+    "nodes": 30,
+    "edges": 90,
+    "degree": 6,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "connected": true,
+    "edge_disjoint_factors": true
+  },
+  "throughput_by_policy": [
+    {
+      "policy": "la_spf_mppr",
+      "label": "LA-SPF-MPPR",
+      "n": 5,
+      "mean_mbps": 546.9258158469943,
+      "sd_mbps": 1.8989069487806205,
+      "median_mbps": 547.2046424617591,
+      "min_mbps": 543.9803353961722,
+      "max_mbps": 549.2893951064405,
+      "mean_flow_mbps": 91.15430264116571,
+      "flow_entries": 3642.0,
+      "group_entries": 0.0,
+      "group_buckets": 0.0
+    },
+    {
+      "policy": "la_spf_potential_ff",
+      "label": "LA-SPF + Potential-FF",
+      "n": 5,
+      "mean_mbps": 545.2342870588684,
+      "sd_mbps": 3.0253904365553557,
+      "median_mbps": 544.5606718738096,
+      "min_mbps": 541.2873739250198,
+      "max_mbps": 548.8874569568039,
+      "mean_flow_mbps": 90.87238117647809,
+      "flow_entries": 3642.0,
+      "group_entries": 1111.0,
+      "group_buckets": 2903.0
+    },
+    {
+      "policy": "ovs_select",
+      "label": "Native OVS SELECT",
+      "n": 5,
+      "mean_mbps": 456.2728777544014,
+      "sd_mbps": 61.94854135936607,
+      "median_mbps": 452.79934389026175,
+      "min_mbps": 372.0984510667493,
+      "max_mbps": 546.9782368608523,
+      "mean_flow_mbps": 76.04547962573356,
+      "flow_entries": 930.0,
+      "group_entries": 419.0,
+      "group_buckets": 1301.0
+    },
+    {
+      "policy": "ovs_select_live",
+      "label": "OVS SELECT + watch_port",
+      "n": 5,
+      "mean_mbps": 457.06195241792005,
+      "sd_mbps": 58.97037997947431,
+      "median_mbps": 461.7904718784372,
+      "min_mbps": 368.97733814220294,
+      "max_mbps": 535.1519872623005,
+      "mean_flow_mbps": 76.17699206965334,
+      "flow_entries": 930.0,
+      "group_entries": 419.0,
+      "group_buckets": 1301.0
+    },
+    {
+      "policy": "mppr4",
+      "label": "Original MPPR-4",
+      "n": 5,
+      "mean_mbps": 464.6182247172976,
+      "sd_mbps": 82.41276270296225,
+      "median_mbps": 448.37616779586847,
+      "min_mbps": 350.1509433976549,
+      "max_mbps": 545.5744409456427,
+      "mean_flow_mbps": 77.43637078621627,
+      "flow_entries": 3642.0,
+      "group_entries": 0.0,
+      "group_buckets": 0.0
+    },
+    {
+      "policy": "spf",
+      "label": "SPF",
+      "n": 5,
+      "mean_mbps": 355.1569983974243,
+      "sd_mbps": 6.685024921390129,
+      "median_mbps": 356.7428562079453,
+      "min_mbps": 344.0344862838863,
+      "max_mbps": 362.0441334630832,
+      "mean_flow_mbps": 59.19283306623738,
+      "flow_entries": 930.0,
+      "group_entries": 0.0,
+      "group_buckets": 0.0
+    },
+    {
+      "policy": "ovs_spf_ff",
+      "label": "SPF + Fast Failover",
+      "n": 5,
+      "mean_mbps": 353.1882611944554,
+      "sd_mbps": 10.961177126992139,
+      "median_mbps": 358.6614676995831,
+      "min_mbps": 340.50238392074436,
+      "max_mbps": 364.77107943997873,
+      "mean_flow_mbps": 58.8647101990759,
+      "flow_entries": 930.0,
+      "group_entries": 419.0,
+      "group_buckets": 1301.0
+    }
+  ],
+  "paired_la_spf_vs_potential_ff": [
+    {
+      "repeat": 0,
+      "la_spf_mbps": 546.9406837933553,
+      "potential_ff_mbps": 548.8874569568039,
+      "delta_mbps": 1.9467731634485972,
+      "delta_pct_vs_la_spf": 0.35593862755766864
+    },
+    {
+      "repeat": 1,
+      "la_spf_mbps": 547.2046424617591,
+      "potential_ff_mbps": 547.5573312426834,
+      "delta_mbps": 0.35268878092426803,
+      "delta_pct_vs_la_spf": 0.06445281226738045
+    },
+    {
+      "repeat": 2,
+      "la_spf_mbps": 549.2893951064405,
+      "potential_ff_mbps": 543.8786012960255,
+      "delta_mbps": -5.41079381041493,
+      "delta_pct_vs_la_spf": -0.9850533905476975
+    },
+    {
+      "repeat": 3,
+      "la_spf_mbps": 543.9803353961722,
+      "potential_ff_mbps": 544.5606718738096,
+      "delta_mbps": 0.5803364776373883,
+      "delta_pct_vs_la_spf": 0.10668335597365637
+    },
+    {
+      "repeat": 4,
+      "la_spf_mbps": 547.2140224772443,
+      "potential_ff_mbps": 541.2873739250198,
+      "delta_mbps": -5.926648552224492,
+      "delta_pct_vs_la_spf": -1.083058603906838
+    }
+  ],
+  "per_flow_goodput_by_policy": [
+    {
+      "policy": "la_spf_mppr",
+      "label": "LA-SPF-MPPR",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 91.15430264116571,
+      "sd_flow_goodput_mbps": 0.9226949304093188,
+      "median_flow_goodput_mbps": 91.41925440525992,
+      "min_flow_goodput_mbps": 89.19198119227968,
+      "max_flow_goodput_mbps": 92.31381590995298
+    },
+    {
+      "policy": "la_spf_potential_ff",
+      "label": "LA-SPF + Potential-FF",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 90.87238117647807,
+      "sd_flow_goodput_mbps": 1.0960787970956325,
+      "median_flow_goodput_mbps": 91.36230295359829,
+      "min_flow_goodput_mbps": 88.55948386476074,
+      "max_flow_goodput_mbps": 91.97940363132352
+    },
+    {
+      "policy": "ovs_select",
+      "label": "Native OVS SELECT",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 76.04547962573356,
+      "sd_flow_goodput_mbps": 25.472631821335895,
+      "median_flow_goodput_mbps": 90.27242185888375,
+      "min_flow_goodput_mbps": 11.210189910413028,
+      "max_flow_goodput_mbps": 92.4549903497798
+    },
+    {
+      "policy": "ovs_select_live",
+      "label": "OVS SELECT + watch_port",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 76.17699206965334,
+      "sd_flow_goodput_mbps": 24.999419716757444,
+      "median_flow_goodput_mbps": 89.84511736698761,
+      "min_flow_goodput_mbps": 8.816685725134482,
+      "max_flow_goodput_mbps": 92.24995268660821
+    },
+    {
+      "policy": "mppr4",
+      "label": "Original MPPR-4",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 77.43637078621627,
+      "sd_flow_goodput_mbps": 24.972858523801847,
+      "median_flow_goodput_mbps": 89.36330972566823,
+      "min_flow_goodput_mbps": 14.77941011821372,
+      "max_flow_goodput_mbps": 92.31163709297748
+    },
+    {
+      "policy": "spf",
+      "label": "SPF",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 59.19283306623738,
+      "sd_flow_goodput_mbps": 28.334922982073966,
+      "median_flow_goodput_mbps": 67.15785548549263,
+      "min_flow_goodput_mbps": 8.66447981056543,
+      "max_flow_goodput_mbps": 91.639896895504
+    },
+    {
+      "policy": "ovs_spf_ff",
+      "label": "SPF + Fast Failover",
+      "n_flow_observations": 30,
+      "mean_flow_goodput_mbps": 58.8647101990759,
+      "sd_flow_goodput_mbps": 28.039929865068263,
+      "median_flow_goodput_mbps": 63.720921726820734,
+      "min_flow_goodput_mbps": 7.613215445128871,
+      "max_flow_goodput_mbps": 92.46031832181876
+    }
+  ],
+  "failure_trial_row_count": 10,
+  "failure_rows_with_recovery_latency": 1,
+  "failure_rows_with_receiver_goodput": 0,
+  "failure_rows_link_down_seen": 10,
+  "potential_ff_backup_port_positive_rows": 5,
+  "topology_checks": [
+    {
+      "scope": "union",
+      "nodes": 30,
+      "edges": 90,
+      "degree_min": 6,
+      "degree_max": 6,
+      "connected": true,
+      "edge_connectivity": 6
+    },
+    {
+      "scope": "plane_0",
+      "nodes": 30,
+      "edges": 45,
+      "degree_min": 3,
+      "degree_max": 3,
+      "connected": true,
+      "edge_connectivity": 3
+    },
+    {
+      "scope": "plane_1",
+      "nodes": 30,
+      "edges": 45,
+      "degree_min": 3,
+      "degree_max": 3,
+      "connected": true,
+      "edge_connectivity": 3
+    }
+  ],
+  "failure_route_plane_mapping": [
+    {
+      "route": "primary",
+      "hop": 1,
+      "from": 27,
+      "to": 3,
+      "plane": 1
+    },
+    {
+      "route": "primary",
+      "hop": 2,
+      "from": 3,
+      "to": 21,
+      "plane": 1
+    },
+    {
+      "route": "primary",
+      "hop": 3,
+      "from": 21,
+      "to": 12,
+      "plane": 0
+    },
+    {
+      "route": "predicted_union_potential_backup",
+      "hop": 1,
+      "from": 27,
+      "to": 25,
+      "plane": 1
+    },
+    {
+      "route": "predicted_union_potential_backup",
+      "hop": 2,
+      "from": 25,
+      "to": 22,
+      "plane": 1
+    },
+    {
+      "route": "predicted_union_potential_backup",
+      "hop": 3,
+      "from": 22,
+      "to": 12,
+      "plane": 1
+    }
+  ]
+}

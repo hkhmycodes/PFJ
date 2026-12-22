@@ -1,0 +1,3 @@
+## Potential-Guided Fast Failover evaluation (2026-12-21)
+
+A reproducible audit addendum for the `pff_main` Mininet/OVS run is stored in `la_spf_run_audit/potential_ff_main/`. It preserves the original RAR and extracted run outputs, includes an analysis script that regenerates eight figures and derived tables, and documents normal-operation throughput, class-specific potential-successor coverage, OpenFlow state cost, and the limitations of the controlled failure test. The failure experiment observed OVS link-down and backup-port egress activity, but did not produce valid paired recovery latency or TCP goodput measurements. It should therefore be treated as an exploratory instrumentation-limited test, not as demonstrated end-to-end fast recovery.

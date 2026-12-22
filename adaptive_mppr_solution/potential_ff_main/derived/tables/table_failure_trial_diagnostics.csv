@@ -1,0 +1,31 @@
+repeat,policy,link_down_seen_by_ovs,backup_port_tx_bytes,ping_sent,ping_received,ping_loss_pct_total_trial,failure_recovery_latency_s,receiver_goodput_mbps,iperf_exit_code,iperf_parse_error,flow_entries,groups,buckets
+0,la_spf_mppr_no_ff,True,0,362,59,83.7017,,,-9,,3632,0,0
+0,la_spf_potential_ff,True,294,69,64,7.24638,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""",3632,1111,2903
+1,la_spf_mppr_no_ff,True,0,363,62,82.9201,,,-9,,3632,0,0
+1,la_spf_potential_ff,True,392,69,64,7.24638,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""",3632,1111,2903
+2,la_spf_mppr_no_ff,True,0,362,58,83.9779,,,-9,,3632,0,0
+2,la_spf_potential_ff,True,392,72,66,8.33333,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""",3632,1111,2903
+3,la_spf_mppr_no_ff,True,0,363,60,83.4711,,,-9,,3632,0,0
+3,la_spf_potential_ff,True,392,69,64,7.24638,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""",3632,1111,2903
+4,la_spf_mppr_no_ff,True,0,363,63,82.6446,0.004312276840209961,,-9,,3632,0,0
+4,la_spf_potential_ff,True,490,70,64,8.57143,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""",3632,1111,2903

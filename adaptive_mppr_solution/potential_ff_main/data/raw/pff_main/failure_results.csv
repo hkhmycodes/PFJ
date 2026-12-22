@@ -1,0 +1,71 @@
+policy,src,dst,class,failed_edge,failed_at_switch,primary_path,predicted_pff_path,predicted_backup_next_hop,backup_port_tx_bytes,link_down_seen_by_ovs,failure_duration_s,failure_recovery_latency_s,last_pre_failure_ping_epoch,first_post_failure_ping_epoch,pre_to_post_ping_gap_s,ping_sent,ping_received,ping_loss_pct_total_trial,receiver_goodput_mbps,receiver_bytes,sender_retransmits,iperf_exit_code,iperf_parse_error,installed_flow_entries,installed_group_entries,installed_group_buckets,repeat
+la_spf_mppr_no_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,,0,True,15,,1797825668.726777,,,362,59,83.7017,,,,-9,,3632,0,0,0
+la_spf_potential_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,25,294,True,15,,1797825719.483146,,,69,64,7.24638,,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.7"",
+		""system_info"":	""Linux mininet-vm 5.4.0-42-generic #46-Ubuntu SMP Fri Jul 10 00:24:02 UTC 2020 x86_64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""error - the server is busy running a test. try again later""
+}
+",3632,1111,2903,0
+la_spf_mppr_no_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,,0,True,15,,1797825728.995746,,,363,62,82.9201,,,,-9,,3632,0,0,1
+la_spf_potential_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,25,392,True,15,,1797825779.843278,,,69,64,7.24638,,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.7"",
+		""system_info"":	""Linux mininet-vm 5.4.0-42-generic #46-Ubuntu SMP Fri Jul 10 00:24:02 UTC 2020 x86_64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""error - the server is busy running a test. try again later""
+}
+",3632,1111,2903,1
+la_spf_mppr_no_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,,0,True,15,,1797825788.079563,,,362,58,83.9779,,,,-9,,3632,0,0,2
+la_spf_potential_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,25,392,True,15,,1797825838.995737,,,72,66,8.33333,,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.7"",
+		""system_info"":	""Linux mininet-vm 5.4.0-42-generic #46-Ubuntu SMP Fri Jul 10 00:24:02 UTC 2020 x86_64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""error - the server is busy running a test. try again later""
+}
+",3632,1111,2903,2
+la_spf_mppr_no_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,,0,True,15,,1797825848.26011,,,363,60,83.4711,,,,-9,,3632,0,0,3
+la_spf_potential_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,25,392,True,15,,1797825899.107441,,,69,64,7.24638,,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.7"",
+		""system_info"":	""Linux mininet-vm 5.4.0-42-generic #46-Ubuntu SMP Fri Jul 10 00:24:02 UTC 2020 x86_64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""error - the server is busy running a test. try again later""
+}
+",3632,1111,2903,3
+la_spf_mppr_no_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,,0,True,15,0.004312276840209961,1797825907.513642,1797825907.565395,0.05175304412841797,363,63,82.6446,,,,-9,,3632,0,0,4
+la_spf_potential_ff,27,12,1,3-27,27,27-3-21-12,27-25-22-12,25,490,True,15,,1797825958.193617,,,70,64,8.57143,,,,1,"Could not parse iperf3 JSON: iperf3 returned zero receiver goodput/bytes
+{
+	""start"":	{
+		""connected"":	[],
+		""version"":	""iperf 3.7"",
+		""system_info"":	""Linux mininet-vm 5.4.0-42-generic #46-Ubuntu SMP Fri Jul 10 00:24:02 UTC 2020 x86_64""
+	},
+	""intervals"":	[],
+	""end"":	{
+	},
+	""error"":	""error - the server is busy running a test. try again later""
+}
+",3632,1111,2903,4

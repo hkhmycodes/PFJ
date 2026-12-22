@@ -1,0 +1,8 @@
+policy,label,flow_entries,group_entries,group_buckets
+la_spf_mppr,LA-SPF-MPPR,3642,0,0
+la_spf_potential_ff,LA-SPF + Potential-FF,3642,1111,2903
+ovs_select,Native OVS SELECT,930,419,1301
+ovs_select_live,OVS SELECT + watch_port,930,419,1301
+mppr4,Original MPPR-4,3642,0,0
+spf,SPF,930,0,0
+ovs_spf_ff,SPF + Fast Failover,930,419,1301

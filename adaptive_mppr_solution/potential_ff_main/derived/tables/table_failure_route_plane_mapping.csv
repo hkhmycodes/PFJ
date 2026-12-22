@@ -1,0 +1,7 @@
+route,hop,from,to,plane
+primary,1,27,3,1
+primary,2,3,21,1
+primary,3,21,12,0
+predicted_union_potential_backup,1,27,25,1
+predicted_union_potential_backup,2,25,22,1
+predicted_union_potential_backup,3,22,12,1

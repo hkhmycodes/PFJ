@@ -1,0 +1,4 @@
+scope,nodes,edges,degree_min,degree_max,connected,edge_connectivity
+union,30,90,6,6,True,6
+plane_0,30,45,3,3,True,3
+plane_1,30,45,3,3,True,3

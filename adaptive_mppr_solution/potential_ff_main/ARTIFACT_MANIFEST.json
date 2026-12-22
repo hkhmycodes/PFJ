@@ -1,0 +1,129 @@
+{
+  "audit_title": "PFJ / LA-SPF-MPPR Potential-Guided Fast Failover Research Audit",
+  "run_created_utc": "2026-12-21T03:50:45Z",
+  "audit_package_created_date": "2026-12-22",
+  "target_repository_path": "la_spf_run_audit/potential_ff_main/",
+  "source_repository": "https://github.com/hkhmycodes/PFJ",
+  "source_repository_commit": "3c1f928519c17f56cfec8bbf4d2885a7999e7945",
+  "original_archive": {
+    "path": "data/source/pff_main_original.rar",
+    "bytes": 12501,
+    "sha256": "bddba5cd65bb05c8fbf49f82427144bb948264c54ec1aed0ff106cd883ddebc6"
+  },
+  "runner_snapshot": {
+    "path": "data/source/potential_ff_mininet.py",
+    "bytes": 53366,
+    "sha256": "e99714ed5bba7d3c59e74638879e879ecc2ef305f9f0db00e9a2cdf813af1fd0",
+    "runtime_identity_verified_by_run_manifest": false
+  },
+  "analysis_script": {
+    "path": "scripts/analyze_pff_main.py",
+    "bytes": 45865,
+    "sha256": "ee5ff220c3f7ff9b8756e84d0da6bb3cd76b4e744f808303c2b4d5afbfc7a223"
+  },
+  "raw_source_files": [
+    {
+      "path": "data/raw/pff_main/failure_results.csv",
+      "bytes": 3667,
+      "sha256": "c8323d5af219533e48e9ecd02c7088c56437b39f451bd9f4262bbd0d2349e2d8"
+    },
+    {
+      "path": "data/raw/pff_main/la_spf_class_assignments.csv",
+      "bytes": 384,
+      "sha256": "92d94ff399f2fb74324e66163503c77fab1534c8f4986924ff3a2166aac3d977"
+    },
+    {
+      "path": "data/raw/pff_main/manifest.json",
+      "bytes": 5940,
+      "sha256": "474c02b5ee4a304cb3123a4cfef73e1e14771c622af28a88567fbadc9d652755"
+    },
+    {
+      "path": "data/raw/pff_main/policy_execution_order.csv",
+      "bytes": 1732,
+      "sha256": "52ce018e777cad57dc24876be0dfaca4c97a7336b0ccf4b2d1541ad5ae2f46c8"
+    },
+    {
+      "path": "data/raw/pff_main/potential_successor_diagnostics.csv",
+      "bytes": 832,
+      "sha256": "59a19eca0425216b8d25acd6668f1a1ee99aa261ae3f661712ef4d3e75fc0f55"
+    },
+    {
+      "path": "data/raw/pff_main/throughput_flows.csv",
+      "bytes": 13567,
+      "sha256": "bee3b64daa9bca1197abf41a4fc91cf17983b658eac44bc4938465ef4cb14752"
+    },
+    {
+      "path": "data/raw/pff_main/throughput_summary.csv",
+      "bytes": 4526,
+      "sha256": "ccbea9dfe53282d65c2f112f6c5020082483a8e33a01e3f32b6adc0a82cac1df"
+    },
+    {
+      "path": "data/raw/pff_main/topology.json",
+      "bytes": 7872,
+      "sha256": "73dff41eeea1b317363d9dd9c96c3182912cfc467120ed2a957283ab8dddf683"
+    },
+    {
+      "path": "data/raw/pff_main/topology_edges.csv",
+      "bytes": 761,
+      "sha256": "c02b6e1f9d84ffd0db5575ac68996f5228cbbd201da059a16055fce2b8493f5e"
+    }
+  ],
+  "generated_figures": [
+    "derived/figures/figure_01_throughput_mean_sd.pdf",
+    "derived/figures/figure_01_throughput_mean_sd.png",
+    "derived/figures/figure_02_paired_la_spf_vs_pff.pdf",
+    "derived/figures/figure_02_paired_la_spf_vs_pff.png",
+    "derived/figures/figure_03_backup_coverage_by_class.pdf",
+    "derived/figures/figure_03_backup_coverage_by_class.png",
+    "derived/figures/figure_04_flow_entries.pdf",
+    "derived/figures/figure_04_flow_entries.png",
+    "derived/figures/figure_05_group_state_cost.pdf",
+    "derived/figures/figure_05_group_state_cost.png",
+    "derived/figures/figure_06_failure_topology_and_paths.pdf",
+    "derived/figures/figure_06_failure_topology_and_paths.png",
+    "derived/figures/figure_07_failure_measurement_diagnostics.pdf",
+    "derived/figures/figure_07_failure_measurement_diagnostics.png",
+    "derived/figures/figure_08_per_flow_goodput_distribution.pdf",
+    "derived/figures/figure_08_per_flow_goodput_distribution.png",
+    "derived/figures/figure_09_potential_ff_architecture.pdf",
+    "derived/figures/figure_09_potential_ff_architecture.png"
+  ],
+  "generated_tables": [
+    "derived/tables/derived_summary.json",
+    "derived/tables/table_failure_data_quality.csv",
+    "derived/tables/table_failure_data_quality.md",
+    "derived/tables/table_failure_route_plane_mapping.csv",
+    "derived/tables/table_failure_route_plane_mapping.md",
+    "derived/tables/table_failure_trial_diagnostics.csv",
+    "derived/tables/table_failure_trial_diagnostics.md",
+    "derived/tables/table_flow_goodput_by_policy.csv",
+    "derived/tables/table_flow_goodput_by_policy.md",
+    "derived/tables/table_openflow_state_cost.csv",
+    "derived/tables/table_openflow_state_cost.md",
+    "derived/tables/table_paired_la_spf_delta.csv",
+    "derived/tables/table_paired_la_spf_delta.md",
+    "derived/tables/table_potential_successor_diagnostics.csv",
+    "derived/tables/table_potential_successor_diagnostics.md",
+    "derived/tables/table_run_configuration.csv",
+    "derived/tables/table_run_configuration.md",
+    "derived/tables/table_throughput_by_policy.csv",
+    "derived/tables/table_throughput_by_policy.md",
+    "derived/tables/table_topology_checks.csv",
+    "derived/tables/table_topology_checks.md",
+    "derived/tables/table_traffic_matrix_and_classes.csv",
+    "derived/tables/table_traffic_matrix_and_classes.md"
+  ],
+  "analysis_generation_environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "networkx": "3.6.1",
+    "matplotlib": "3.10.8"
+  },
+  "reproducibility_notes": [
+    "Raw run environment: Python 3.8.5, NetworkX 3.1, Linux kernel 5.4.0-42-generic (from archived manifest).",
+    "The analysis script only post-processes archived JSON/CSV output; it does not rerun Mininet.",
+    "The run manifest does not contain the runtime SHA-256 of potential_ff_mininet.py; the supplied snapshot is traceable but exact runtime identity is not independently authenticated.",
+    "Failure-phase iperf3 and Ping-derived recovery metrics are incomplete and must not be reported as recovery performance.",
+    "The recorded primary route mixes links from both planes; this run is not a plane-locked/cross-plane failover experiment."
+  ]
+}
