@@ -1,0 +1,2 @@
+algorithm,trials,mean_max_directed_utilization,workloads_with_any_overloaded_directed_link_pct,mean_over_capacity_directed_links,mean_sum_squared_directed_utilization,mean_total_hops,mean_stretch,mean_plane_assigned_flows,p95_max_selected_flow_stretch,maximum_selected_flow_stretch,selected_nonunit_stretch_flows,selected_flow_count,traffic_seed,demand_mbps,capacity_mbps,stretch_cap,max_paths_per_scope
+plane_aware_spf_all_equal_cost_paths,500,0.9216,2.4,0.024,9.847980000000005,12.11,1.0,3.674,1.0,1.0,0,3000,920261220,90.0,100.0,1.25,64

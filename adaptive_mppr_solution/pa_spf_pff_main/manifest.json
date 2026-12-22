@@ -1,0 +1,179 @@
+{
+  "algorithm": "Plane-Aware SPF with one-transition Potential Fast Failover; residual-union is the main PA-PFF policy and alternate-plane is a structural comparison",
+  "created_utc": "2026-12-22T06:26:34Z",
+  "python": "3.8.5 (default, Jul 28 2020, 12:59:40) \n[GCC 9.3.0]",
+  "networkx": "3.1",
+  "parameters": {
+    "switches": 30,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "classes": 4,
+    "trees_per_plane": 8,
+    "seed": 20261219,
+    "topology_json": "input/topology.json",
+    "pairs_file": null,
+    "bw": 100.0,
+    "delay": "1ms",
+    "max_queue_size": 100,
+    "duration": 10,
+    "repeats": 5,
+    "flow_demand_mbps": 90.0,
+    "stretch_cap": 1.25,
+    "max_paths_per_scope": 64,
+    "iperf_port": 5201,
+    "failure_test": true,
+    "failure_pair_src": 18,
+    "failure_pair_dst": 13,
+    "failure_edge_index": 0,
+    "failure_repeats": 5,
+    "failure_warmup": 2.0,
+    "failure_hold": 5.0,
+    "failure_post": 2.0,
+    "ping_interval": 0.05,
+    "screen_trials": 500,
+    "screen_only": false,
+    "out": "pa_spf_pff_main"
+  },
+  "topology": {
+    "nodes": 30,
+    "edges": 90,
+    "union_degree": 6,
+    "planes": [
+      {
+        "plane": 0,
+        "edges": 45,
+        "degree": 3,
+        "edge_connectivity": 3,
+        "diameter": 6
+      },
+      {
+        "plane": 1,
+        "edges": 45,
+        "degree": 3,
+        "edge_connectivity": 3,
+        "diameter": 6
+      }
+    ]
+  },
+  "factor_rejection_attempts": [],
+  "topology_source": "input/topology.json",
+  "hotspot_assignments": [
+    {
+      "mode": 0,
+      "plane": 0,
+      "path": [
+        9,
+        26,
+        11
+      ],
+      "hops": 2,
+      "stretch": 1.0,
+      "flow_index": 0,
+      "src": 9,
+      "dst": 11,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 3.24
+    },
+    {
+      "mode": 0,
+      "plane": 0,
+      "path": [
+        15,
+        2,
+        4,
+        0
+      ],
+      "hops": 3,
+      "stretch": 1.0,
+      "flow_index": 1,
+      "src": 15,
+      "dst": 0,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 10.530000000000005
+    },
+    {
+      "mode": 1,
+      "plane": 1,
+      "path": [
+        27,
+        25,
+        22,
+        12
+      ],
+      "hops": 3,
+      "stretch": 1.0,
+      "flow_index": 2,
+      "src": 27,
+      "dst": 12,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 12.960000000000006
+    },
+    {
+      "mode": 0,
+      "plane": 0,
+      "path": [
+        8,
+        29,
+        14,
+        16
+      ],
+      "hops": 3,
+      "stretch": 1.0,
+      "flow_index": 3,
+      "src": 8,
+      "dst": 16,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 5.670000000000002
+    },
+    {
+      "mode": 1,
+      "plane": 1,
+      "path": [
+        10,
+        0,
+        8,
+        2
+      ],
+      "hops": 3,
+      "stretch": 1.0,
+      "flow_index": 4,
+      "src": 10,
+      "dst": 2,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 8.100000000000003
+    },
+    {
+      "mode": "union",
+      "plane": "",
+      "path": [
+        18,
+        10,
+        13
+      ],
+      "hops": 2,
+      "stretch": 1.0,
+      "flow_index": 5,
+      "src": 18,
+      "dst": 13,
+      "projected_peak_utilization": 0.9,
+      "projected_sum_squared_utilization": 1.62
+    }
+  ],
+  "hotspot_assignment_summary": {
+    "max_util": 0.9,
+    "sum_squared_util": 12.960000000000006,
+    "over_capacity_links": 0,
+    "total_hops": 16,
+    "mean_stretch": 1.0,
+    "plane_assigned_flows": 5
+  },
+  "design_notes": {
+    "normal_paths": "All equal-cost shortest paths in each plane are candidates when within stretch_cap; union-graph shortest paths are always retained as a stretch-1 fallback.",
+    "ingress_selection": "Greedy flow assignment minimizes projected maximum directed-link utilization, then sum of squared utilizations, then stretch/hops; it uses the same traffic-demand/capacity model as the existing LA-SPF screen.",
+    "failover": "Two PA-PFF variants are compared. The alternate-plane variant sends the backup suffix over a plane other than the failed edge's plane. The residual-union variant sends it over an SPF path in G-e (the union with the failed edge removed), using a per-failure potential.",
+    "loop_freedom": "Primary paths are shortest paths in either the union or one plane. Backup labels are terminal states and use static SPF forwarding in either an alternate plane or the residual union G-e; the corresponding distance potential strictly decreases at every hop. There is one primary-to-backup state transition and no transition back.",
+    "failure_scope": "Guarantee applies to one directly detected primary-path link failure, assuming every plane remains connected. It does not cover multiple simultaneous failures or silent failures without a liveness detector.",
+    "state_scope": "Route-specific labels are installed for the active measured flows. State counts must be compared with awareness that the current LA-SPF baseline preinstalls all destination/class routes.",
+    "mininet": "Central/offline route computation with static OpenFlow 1.3 rules and local FF groups; this is not distributed Link-State and does not measure controller convergence."
+  }
+}

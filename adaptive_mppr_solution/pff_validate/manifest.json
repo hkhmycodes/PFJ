@@ -1,0 +1,157 @@
+{
+  "created_utc": "2026-12-21T03:49:06Z",
+  "python": "3.8.5 (default, Jul 28 2020, 12:59:40) \n[GCC 9.3.0]",
+  "platform": "Linux-5.4.0-42-generic-x86_64-with-glibc2.29",
+  "networkx": "3.1",
+  "parameters": {
+    "switches": 30,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "classes": 4,
+    "trees_per_plane": 8,
+    "pairs_file": null,
+    "seed": 20261219,
+    "bw": 100.0,
+    "delay": "1ms",
+    "max_queue_size": 100,
+    "duration": 10,
+    "repeats": 5,
+    "failure_repeats": 3,
+    "flow_demand_mbps": 90.0,
+    "route_epsilon": 1.5,
+    "stretch_cap": 1.25,
+    "iperf_port": 5201,
+    "failure_duration": 15,
+    "failure_warmup": 3.0,
+    "ping_interval": 0.05,
+    "out": "pff_validate",
+    "validate_only": true,
+    "skip_failure_test": false,
+    "skip_mppr4": false,
+    "skip_select_live": false
+  },
+  "topology": {
+    "factor_attempts": [
+      1,
+      432
+    ],
+    "nodes": 30,
+    "edges": 90,
+    "degree": 6,
+    "planes": 2,
+    "degree_per_plane": 3,
+    "connected": true,
+    "edge_disjoint_factors": true
+  },
+  "la_spf_hotspot_class_assignment": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "potential_ff_failure_case": {
+    "flow_index": 2,
+    "src": 27,
+    "dst": 12,
+    "class": 1,
+    "failed_at_switch": 27,
+    "primary_next_hop": 3,
+    "failed_edge": [
+      3,
+      27
+    ],
+    "primary_path": [
+      27,
+      3,
+      21,
+      12
+    ],
+    "predicted_backup_path": [
+      27,
+      25,
+      22,
+      12
+    ],
+    "primary_stretch": 1.0,
+    "backup_stretch": 1.0,
+    "class_nonzero": true
+  },
+  "potential_diagnostics": [
+    {
+      "class": 0,
+      "forwarding_states": 870,
+      "groups_with_multiple_buckets": 419,
+      "fraction_groups_with_backup": 0.48160919540229885,
+      "total_buckets": 1752,
+      "mean_buckets_per_group": 2.013793103448276,
+      "max_buckets_in_group": 6,
+      "route_edges_over_all_ordered_pairs": 1764,
+      "route_edges_with_local_potential_backup": 510,
+      "single_link_local_backup_coverage": 0.2891156462585034,
+      "single_link_backup_cases_checked": 510,
+      "backup_stretch_mean": 1.0,
+      "backup_stretch_p95": 1.0,
+      "backup_stretch_max": 1.0
+    },
+    {
+      "class": 1,
+      "forwarding_states": 870,
+      "groups_with_multiple_buckets": 179,
+      "fraction_groups_with_backup": 0.2057471264367816,
+      "total_buckets": 1099,
+      "mean_buckets_per_group": 1.2632183908045977,
+      "max_buckets_in_group": 5,
+      "route_edges_over_all_ordered_pairs": 1940,
+      "route_edges_with_local_potential_backup": 215,
+      "single_link_local_backup_coverage": 0.11082474226804123,
+      "single_link_backup_cases_checked": 215,
+      "backup_stretch_mean": 1.0906976744186045,
+      "backup_stretch_p95": 1.5,
+      "backup_stretch_max": 1.6666666666666667
+    },
+    {
+      "class": 2,
+      "forwarding_states": 870,
+      "groups_with_multiple_buckets": 213,
+      "fraction_groups_with_backup": 0.24482758620689654,
+      "total_buckets": 1140,
+      "mean_buckets_per_group": 1.3103448275862069,
+      "max_buckets_in_group": 5,
+      "route_edges_over_all_ordered_pairs": 1889,
+      "route_edges_with_local_potential_backup": 253,
+      "single_link_local_backup_coverage": 0.1339332980412917,
+      "single_link_backup_cases_checked": 253,
+      "backup_stretch_mean": 1.0441370223978919,
+      "backup_stretch_p95": 1.3333333333333333,
+      "backup_stretch_max": 1.5
+    },
+    {
+      "class": 3,
+      "forwarding_states": 870,
+      "groups_with_multiple_buckets": 300,
+      "fraction_groups_with_backup": 0.3448275862068966,
+      "total_buckets": 1281,
+      "mean_buckets_per_group": 1.4724137931034482,
+      "max_buckets_in_group": 5,
+      "route_edges_over_all_ordered_pairs": 1791,
+      "route_edges_with_local_potential_backup": 364,
+      "single_link_local_backup_coverage": 0.2032384142936907,
+      "single_link_backup_cases_checked": 364,
+      "backup_stretch_mean": 1.0091575091575091,
+      "backup_stretch_p95": 1.0,
+      "backup_stretch_max": 1.3333333333333333
+    }
+  ],
+  "method_notes": {
+    "research_alignment": "This is an additive evaluation of the existing PFJ + centralized/offline LA-SPF-MPPR work. It does not implement Per-Plane Link-State or DSN.",
+    "la_spf_mppr": "Uses the existing adaptive_mppr.py route generation and greedy flow-class selection without changing their weights, epsilon, or normal-operation stretch cap.",
+    "potential_ff": "For every destination/class/switch, the FF group contains all neighbours satisfying H(v)=w(v,u)+H(u). The existing parent is bucket 1; alternatives follow in deterministic order. The class VLAN is unchanged end-to-end.",
+    "proof_scope": "Every installed FF bucket strictly decreases the same positive weighted potential H for the fixed destination/class. Hence switching among these buckets cannot create a forwarding loop. The hop-stretch guarantee is the weighted bound <=(1+epsilon)*d_G; exact backup stretch is measured separately. The normal ingress class selector still enforces its existing stretch_cap only on the primary route.",
+    "failure_scope": "The Mininet failure test is a directly detected switch-port/link-down event. It does not claim recovery from silent remote failures without BFD or another liveness mechanism.",
+    "select_baseline": "ovs_select is a native OVS SELECT group over all equal-hop shortest next hops. ovs_select_live adds watch_port to SELECT buckets; it is a live-bucket SELECT variant, not an OpenFlow type=ff group. ovs_spf_ff is a separate type=ff group over equal-hop shortest next hops.",
+    "control_plane": "Central offline route computation and static OpenFlow 1.3 flow/group installation. No distributed control-plane convergence is measured.",
+    "mininet_scope": "Mininet/OVS emulation, not physical-switch hardware results. TCP throughput is measured without concurrent ping; ping is only run in the separate controlled-failure trial."
+  }
+}

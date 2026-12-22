@@ -1,0 +1,367 @@
+policy,repeat,src,dst,primary_path,reverse_spf_path,failed_edge,failed_at_switch,failed_primary_spf_next_hops,reverse_failure_switch,reverse_failed_spf_next_hops,backup_scope,backup_plane,backup_path,backup_stretch,backup_prefix_avoided,reverse_backup_scope,reverse_backup_plane,reverse_backup_path,reverse_backup_stretch,reverse_backup_prefix_avoided,link_down_seen_by_ovs,reverse_link_down_seen_by_ovs,link_down_detection_delay_s,backup_port_tx_bytes_during_failure,reverse_backup_port_tx_bytes_during_failure,alternate_egress_tx_bytes_during_failure,reverse_alternate_egress_tx_bytes_during_failure,ping_command,ping_exit_code,ping_timed_out,ping_parse_valid,ping_output_tail,ping_sent,ping_received,ping_loss_pct,pre_failure_replies,replies_during_failure,post_restore_replies,first_reply_after_failure_s,first_reply_after_restore_s,maximum_inter_reply_gap_s,maximum_inter_reply_gap_event_s,failure_hold_s,installed_flow_entries,installed_group_entries,installed_group_buckets,failure_measurement_valid,pa_pff_forward_backup_port,pa_pff_reverse_backup_port,forward_group_stats_before,forward_group_stats_during,reverse_group_stats_before,reverse_group_stats_during,forward_ff_backup_bucket_used,reverse_ff_backup_bucket_used,forward_backup_port_used,reverse_backup_port_used,pa_pff_bidirectional_backup_confirmed,pa_pff_bidirectional_delivery_confirmed,pa_pff_failure_test_passed,forward_ff_group_id,forward_ff_group_found_before,forward_ff_group_found_during,forward_ff_group_packet_delta,forward_ff_primary_bucket_packet_delta,forward_ff_backup_bucket_packet_delta,forward_ff_backup_bucket_byte_delta,forward_ff_group_stats_before,forward_ff_group_stats_during,forward_ff_group_description_during,reverse_ff_group_id,reverse_ff_group_found_before,reverse_ff_group_found_during,reverse_ff_group_packet_delta,reverse_ff_primary_bucket_packet_delta,reverse_ff_backup_bucket_packet_delta,reverse_ff_backup_bucket_byte_delta,reverse_ff_group_stats_before,reverse_ff_group_stats_during,reverse_ff_group_description_during
+plane_aware_spf,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,,,,,,,,,,,True,True,0.03766720200110285,,,0,196,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"1797928301.354450] 64 bytes from 10.0.0.14: icmp_seq=201 ttl=64 time=10.1 ms
+[1797928301.405803] 64 bytes from 10.0.0.14: icmp_seq=202 ttl=64 time=10.6 ms
+[1797928301.455934] 64 bytes from 10.0.0.14: icmp_seq=203 ttl=64 time=9.80 ms
+[1797928301.509035] 64 bytes from 10.0.0.14: icmp_seq=204 ttl=64 time=11.8 ms
+[1797928301.559927] 64 bytes from 10.0.0.14: icmp_seq=205 ttl=64 time=10.8 ms
+[1797928301.611593] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=11.4 ms
+[1797928301.661178] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=10.3 ms
+[1797928301.711410] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=9.83 ms
+[1797928301.762886] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=10.7 ms
+[1797928301.814628] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=10.7 ms
+[1797928301.865370] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=10.4 ms
+[1797928301.916163] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=10.5 ms
+[1797928301.967897] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=10.7 ms
+[1797928302.019668] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=11.4 ms
+[1797928302.070332] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=11.3 ms
+[1797928302.121119] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=11.4 ms
+[1797928302.171081] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=10.7 ms
+[1797928302.222656] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=10.8 ms
+[1797928302.274874] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=11.8 ms
+[1797928302.324931] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=9.93 ms
+[1797928302.376777] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=11.0 ms
+[1797928302.426157] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=9.79 ms
+[1797928302.477190] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=9.14 ms
+[1797928302.530423] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=11.6 ms
+[1797928302.580382] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=9.90 ms
+[1797928302.632963] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=10.7 ms
+[1797928302.682802] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=9.58 ms
+[1797928302.735488] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=11.4 ms
+[1797928302.785432] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=10.8 ms
+[1797928302.836012] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=9.65 ms
+
+--- 10.0.0.14 ping statistics ---
+230 packets transmitted, 172 received, 25.2174% packet loss, time 11978ms
+rtt min/avg/max/mdev = 8.872/10.665/15.068/0.855 ms
+",230,172,25.2174,48,0,124,3.239948034286499,0.06372809410095215,3.2942700386047363,3.2942700386047363,3.0,38,0,0,True,,,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+",False,False,False,False,False,False,False,,,,,,,,,,,,,,,,,,,,
+spf,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,,,,,,,,,,,True,True,0.03743609999946784,,,0,196,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"1797928316.948879] 64 bytes from 10.0.0.14: icmp_seq=201 ttl=64 time=9.92 ms
+[1797928317.000357] 64 bytes from 10.0.0.14: icmp_seq=202 ttl=64 time=10.6 ms
+[1797928317.049369] 64 bytes from 10.0.0.14: icmp_seq=203 ttl=64 time=9.92 ms
+[1797928317.100665] 64 bytes from 10.0.0.14: icmp_seq=204 ttl=64 time=10.4 ms
+[1797928317.151770] 64 bytes from 10.0.0.14: icmp_seq=205 ttl=64 time=9.91 ms
+[1797928317.203349] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=10.6 ms
+[1797928317.254511] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=10.8 ms
+[1797928317.303268] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=9.12 ms
+[1797928317.354898] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=10.2 ms
+[1797928317.406215] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=10.2 ms
+[1797928317.456064] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=9.35 ms
+[1797928317.508646] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=11.5 ms
+[1797928317.559351] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=10.7 ms
+[1797928317.610164] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=10.7 ms
+[1797928317.661255] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=10.8 ms
+[1797928317.712880] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=10.7 ms
+[1797928317.763700] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=10.7 ms
+[1797928317.814956] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=11.0 ms
+[1797928317.865326] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=10.6 ms
+[1797928317.916875] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=10.3 ms
+[1797928317.967860] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=9.88 ms
+[1797928318.018726] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=10.5 ms
+[1797928318.068730] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=9.27 ms
+[1797928318.122021] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=11.5 ms
+[1797928318.171196] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=9.64 ms
+[1797928318.221827] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=9.92 ms
+[1797928318.272836] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=10.1 ms
+[1797928318.324286] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=10.7 ms
+[1797928318.374142] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=10.2 ms
+[1797928318.426526] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=11.6 ms
+
+--- 10.0.0.14 ping statistics ---
+230 packets transmitted, 173 received, 24.7826% packet loss, time 11960ms
+rtt min/avg/max/mdev = 8.872/10.470/15.530/0.872 ms
+",230,173,24.7826,48,0,125,3.166718006134033,0.019695520401000977,3.2344160079956055,3.2344160079956055,3.0,930,0,0,True,,,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+",False,False,False,False,False,False,False,,,,,,,,,,,,,,,,,,,,
+ovs_select_live,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,,,,,,,,,,,True,True,0.03607572200053255,,,0,196,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"97928333.835756] 64 bytes from 10.0.0.14: icmp_seq=201 ttl=64 time=9.47 ms
+[1797928333.888574] 64 bytes from 10.0.0.14: icmp_seq=202 ttl=64 time=11.7 ms
+[1797928333.937885] 64 bytes from 10.0.0.14: icmp_seq=203 ttl=64 time=9.92 ms
+[1797928333.990393] 64 bytes from 10.0.0.14: icmp_seq=204 ttl=64 time=11.7 ms
+[1797928334.039208] 64 bytes from 10.0.0.14: icmp_seq=205 ttl=64 time=9.55 ms
+[1797928334.090982] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=10.4 ms
+[1797928334.141553] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=9.52 ms
+[1797928334.193578] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=10.6 ms
+[1797928334.244302] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=9.68 ms
+[1797928334.296010] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=10.7 ms
+[1797928334.346691] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=10.6 ms
+[1797928334.396808] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=10.0 ms
+[1797928334.448179] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=10.6 ms
+[1797928334.498172] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=10.3 ms
+[1797928334.549610] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=9.90 ms
+[1797928334.600602] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=10.00 ms
+[1797928334.651885] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=10.6 ms
+[1797928334.702989] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=10.00 ms
+[1797928334.754454] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=10.8 ms
+[1797928334.804643] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=10.1 ms
+[1797928334.855163] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=9.81 ms
+[1797928334.906997] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=10.0 ms
+[1797928334.958504] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=10.8 ms
+[1797928335.009793] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=10.2 ms
+[1797928335.060320] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=10.9 ms
+[1797928335.111938] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=11.6 ms
+[1797928335.162816] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=11.4 ms
+[1797928335.213585] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=11.1 ms
+[1797928335.263272] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=9.78 ms
+[1797928335.315716] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=11.4 ms
+
+--- 10.0.0.14 ping statistics ---
+230 packets transmitted, 173 received, 24.7826% packet loss, time 11959ms
+rtt min/avg/max/mdev = 8.869/10.485/16.503/0.780 ms
+",230,173,24.7826,48,0,125,3.181772470474243,0.01182246208190918,3.241485118865967,3.241485118865967,3.0,930,419,1301,True,,,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=200078,duration=4.218s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200168,duration=4.217s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200468,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200258,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200618,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200018,duration=4.220s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200498,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200708,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200858,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200378,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200228,duration=4.217s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200648,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200888,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200108,duration=4.218s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200768,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200798,duration=4.216s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=200078,duration=7.437s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200168,duration=7.436s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200468,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200258,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200618,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200018,duration=7.439s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200498,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200708,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200858,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200378,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200228,duration=7.436s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200648,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200888,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200108,duration=7.437s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200768,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200798,duration=7.435s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=200190,duration=5.472s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200610,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200640,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200760,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200790,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200220,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200430,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200490,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200700,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200070,duration=5.474s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200130,duration=5.473s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200160,duration=5.472s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200250,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200340,duration=5.471s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=200190,duration=8.690s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200610,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200640,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200760,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200790,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200220,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200430,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200490,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=200700,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200070,duration=8.692s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=200130,duration=8.691s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200160,duration=8.690s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=200250,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=200340,duration=8.689s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+",False,False,False,False,False,False,False,,,,,,,,,,,,,,,,,,,,
+plane_aware_spf_pff,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,residual_union,residual_union,18-4-0-8-13,2.0,True,residual_union,residual_union,10-0-4-18,2.0,True,True,True,0.036168152999380254,5880,5978,5880,6174,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"797928349.473591] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=10.7 ms
+[1797928349.524274] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=9.95 ms
+[1797928349.575980] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=11.6 ms
+[1797928349.625731] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=10.6 ms
+[1797928349.676577] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=10.7 ms
+[1797928349.728359] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=10.8 ms
+[1797928349.780013] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=10.8 ms
+[1797928349.831684] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=10.7 ms
+[1797928349.884376] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=12.3 ms
+[1797928349.934223] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=10.8 ms
+[1797928349.985104] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=10.4 ms
+[1797928350.037884] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=11.6 ms
+[1797928350.087837] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=11.4 ms
+[1797928350.137385] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=9.72 ms
+[1797928350.189310] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=10.6 ms
+[1797928350.239906] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=10.7 ms
+[1797928350.290057] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=9.79 ms
+[1797928350.340889] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=9.06 ms
+[1797928350.393523] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=10.9 ms
+[1797928350.442794] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=9.20 ms
+[1797928350.496166] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=11.6 ms
+[1797928350.545826] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=10.6 ms
+[1797928350.596666] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=11.0 ms
+[1797928350.648556] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=11.7 ms
+[1797928350.700135] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=12.6 ms
+[1797928350.748032] 64 bytes from 10.0.0.14: icmp_seq=231 ttl=64 time=10.4 ms
+[1797928350.799605] 64 bytes from 10.0.0.14: icmp_seq=232 ttl=64 time=10.7 ms
+[1797928350.851402] 64 bytes from 10.0.0.14: icmp_seq=233 ttl=64 time=10.7 ms
+[1797928350.903148] 64 bytes from 10.0.0.14: icmp_seq=234 ttl=64 time=11.3 ms
+[1797928350.953657] 64 bytes from 10.0.0.14: icmp_seq=235 ttl=64 time=10.9 ms
+
+--- 10.0.0.14 ping statistics ---
+236 packets transmitted, 234 received, 0.847458% packet loss, time 11998ms
+rtt min/avg/max/mdev = 8.879/12.178/23.128/2.633 ms
+",236,234,0.847458,47,63,124,0.01331019401550293,0.04299759864807129,0.10599303245544434,0.10599303245544434,3.0,56,4,8,True,2,2,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700018,duration=3.723s,ref_count=2,packet_count=40,byte_count=3920,bucket0:packet_count=40,byte_count=3920,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700018,duration=6.956s,ref_count=2,packet_count=107,byte_count=10486,bucket0:packet_count=48,byte_count=4704,bucket1:packet_count=59,byte_count=5782
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700010,duration=4.684s,ref_count=1,packet_count=40,byte_count=4080,bucket0:packet_count=40,byte_count=4080,bucket1:packet_count=0,byte_count=0
+ group_id=700110,duration=4.683s,ref_count=1,packet_count=39,byte_count=3978,bucket0:packet_count=39,byte_count=3978,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700010,duration=7.917s,ref_count=1,packet_count=48,byte_count=4896,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=0,byte_count=0
+ group_id=700110,duration=7.916s,ref_count=1,packet_count=107,byte_count=10914,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=59,byte_count=6018
+",True,True,True,True,True,True,True,700018,True,True,67,8,59,5782," group_id=700018,duration=3.723s,ref_count=2,packet_count=40,byte_count=3920,bucket0:packet_count=40,byte_count=3920,bucket1:packet_count=0,byte_count=0"," group_id=700018,duration=6.956s,ref_count=2,packet_count=107,byte_count=10486,bucket0:packet_count=48,byte_count=4704,bucket1:packet_count=59,byte_count=5782",,700110,True,True,68,9,59,6018," group_id=700110,duration=4.683s,ref_count=1,packet_count=39,byte_count=3978,bucket0:packet_count=39,byte_count=3978,bucket1:packet_count=0,byte_count=0"," group_id=700110,duration=7.916s,ref_count=1,packet_count=107,byte_count=10914,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=59,byte_count=6018",
+ovs_spf_ff,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,,,,,,,,,,,True,True,0.037990140001056716,,,0,196,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"1797928366.419799] 64 bytes from 10.0.0.14: icmp_seq=201 ttl=64 time=10.8 ms
+[1797928366.469705] 64 bytes from 10.0.0.14: icmp_seq=202 ttl=64 time=10.2 ms
+[1797928366.521834] 64 bytes from 10.0.0.14: icmp_seq=203 ttl=64 time=10.7 ms
+[1797928366.572823] 64 bytes from 10.0.0.14: icmp_seq=204 ttl=64 time=10.8 ms
+[1797928366.624602] 64 bytes from 10.0.0.14: icmp_seq=205 ttl=64 time=11.6 ms
+[1797928366.674508] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=10.7 ms
+[1797928366.726994] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=11.7 ms
+[1797928366.776801] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=10.6 ms
+[1797928366.827579] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=10.6 ms
+[1797928366.880455] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=11.5 ms
+[1797928366.931293] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=11.4 ms
+[1797928366.981973] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=10.7 ms
+[1797928367.032431] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=10.8 ms
+[1797928367.081200] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=9.10 ms
+[1797928367.133783] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=10.8 ms
+[1797928367.184491] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=10.7 ms
+[1797928367.236420] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=11.8 ms
+[1797928367.285125] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=9.39 ms
+[1797928367.338742] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=11.6 ms
+[1797928367.388259] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=10.4 ms
+[1797928367.440243] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=11.3 ms
+[1797928367.491291] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=10.9 ms
+[1797928367.540780] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=9.51 ms
+[1797928367.593300] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=11.3 ms
+[1797928367.644038] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=11.6 ms
+[1797928367.693779] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=10.6 ms
+[1797928367.744559] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=10.6 ms
+[1797928367.795598] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=10.8 ms
+[1797928367.845434] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=10.5 ms
+[1797928367.896919] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=11.2 ms
+
+--- 10.0.0.14 ping statistics ---
+230 packets transmitted, 173 received, 24.7826% packet loss, time 11969ms
+rtt min/avg/max/mdev = 8.865/10.624/12.678/0.776 ms
+",230,173,24.7826,48,0,125,3.169874668121338,0.024889469146728516,3.2401278018951416,3.2401278018951416,3.0,930,419,1301,True,,,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=300468,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300108,duration=4.255s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300378,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300498,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300618,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300168,duration=4.255s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300258,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300228,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300708,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300858,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300648,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300798,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300018,duration=4.257s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300078,duration=4.256s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300768,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300888,duration=4.254s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=300468,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300108,duration=7.451s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300378,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300498,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300618,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300168,duration=7.451s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300258,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300228,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300708,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300858,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300648,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300798,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300018,duration=7.453s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300078,duration=7.452s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300768,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300888,duration=7.450s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=300250,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300700,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300760,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300130,duration=5.516s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300340,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300190,duration=5.515s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300430,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300640,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300790,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300160,duration=5.515s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300220,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300490,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300070,duration=5.517s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300610,duration=5.514s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=300250,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0
+ group_id=300700,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300760,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300130,duration=8.713s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300340,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300190,duration=8.712s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300430,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300640,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300790,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300160,duration=8.712s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+ group_id=300220,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300490,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0
+ group_id=300070,duration=8.714s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0,bucket2:packet_count=0,byte_count=0,bucket3:packet_count=0,byte_count=0,bucket4:packet_count=0,byte_count=0
+ group_id=300610,duration=8.711s,ref_count=1,packet_count=0,byte_count=0,bucket0:packet_count=0,byte_count=0,bucket1:packet_count=0,byte_count=0
+",False,False,False,False,False,False,False,,,,,,,,,,,,,,,,,,,,
+plane_aware_spf_pff_plane,0,18,13,18-10-13,13-10-18,10-18,18,1,10,True,alternate_plane,0,18-4-2-15-13,2.0,True,alternate_plane,0,10-3-0-4-18,2.5,True,True,True,0.03326462299992272,5782,5880,5782,6076,ping -4 -n -D -i 0.05 -w 12 10.0.0.14,0,False,True,"797928382.086424] 64 bytes from 10.0.0.14: icmp_seq=206 ttl=64 time=10.3 ms
+[1797928382.139263] 64 bytes from 10.0.0.14: icmp_seq=207 ttl=64 time=11.8 ms
+[1797928382.186669] 64 bytes from 10.0.0.14: icmp_seq=208 ttl=64 time=9.12 ms
+[1797928382.239928] 64 bytes from 10.0.0.14: icmp_seq=209 ttl=64 time=11.8 ms
+[1797928382.288686] 64 bytes from 10.0.0.14: icmp_seq=210 ttl=64 time=9.98 ms
+[1797928382.340418] 64 bytes from 10.0.0.14: icmp_seq=211 ttl=64 time=10.9 ms
+[1797928382.390992] 64 bytes from 10.0.0.14: icmp_seq=212 ttl=64 time=9.95 ms
+[1797928382.443798] 64 bytes from 10.0.0.14: icmp_seq=213 ttl=64 time=11.7 ms
+[1797928382.491940] 64 bytes from 10.0.0.14: icmp_seq=214 ttl=64 time=9.17 ms
+[1797928382.545672] 64 bytes from 10.0.0.14: icmp_seq=215 ttl=64 time=11.0 ms
+[1797928382.594689] 64 bytes from 10.0.0.14: icmp_seq=216 ttl=64 time=9.02 ms
+[1797928382.648263] 64 bytes from 10.0.0.14: icmp_seq=217 ttl=64 time=11.6 ms
+[1797928382.697310] 64 bytes from 10.0.0.14: icmp_seq=218 ttl=64 time=9.99 ms
+[1797928382.748990] 64 bytes from 10.0.0.14: icmp_seq=219 ttl=64 time=10.7 ms
+[1797928382.800166] 64 bytes from 10.0.0.14: icmp_seq=220 ttl=64 time=11.3 ms
+[1797928382.850492] 64 bytes from 10.0.0.14: icmp_seq=221 ttl=64 time=10.8 ms
+[1797928382.900616] 64 bytes from 10.0.0.14: icmp_seq=222 ttl=64 time=9.84 ms
+[1797928382.953489] 64 bytes from 10.0.0.14: icmp_seq=223 ttl=64 time=11.7 ms
+[1797928383.004291] 64 bytes from 10.0.0.14: icmp_seq=224 ttl=64 time=11.6 ms
+[1797928383.053510] 64 bytes from 10.0.0.14: icmp_seq=225 ttl=64 time=11.1 ms
+[1797928383.104246] 64 bytes from 10.0.0.14: icmp_seq=226 ttl=64 time=11.5 ms
+[1797928383.154956] 64 bytes from 10.0.0.14: icmp_seq=227 ttl=64 time=11.5 ms
+[1797928383.205746] 64 bytes from 10.0.0.14: icmp_seq=228 ttl=64 time=11.6 ms
+[1797928383.255540] 64 bytes from 10.0.0.14: icmp_seq=229 ttl=64 time=10.6 ms
+[1797928383.307189] 64 bytes from 10.0.0.14: icmp_seq=230 ttl=64 time=11.4 ms
+[1797928383.356752] 64 bytes from 10.0.0.14: icmp_seq=231 ttl=64 time=10.1 ms
+[1797928383.408135] 64 bytes from 10.0.0.14: icmp_seq=232 ttl=64 time=10.1 ms
+[1797928383.459495] 64 bytes from 10.0.0.14: icmp_seq=233 ttl=64 time=10.5 ms
+[1797928383.510686] 64 bytes from 10.0.0.14: icmp_seq=234 ttl=64 time=10.5 ms
+[1797928383.562143] 64 bytes from 10.0.0.14: icmp_seq=235 ttl=64 time=10.7 ms
+
+--- 10.0.0.14 ping statistics ---
+235 packets transmitted, 234 received, 0.425532% packet loss, time 11951ms
+rtt min/avg/max/mdev = 8.833/12.399/25.356/3.054 ms
+",235,234,0.425532,48,61,125,0.058860063552856445,0.006747722625732422,0.1067190170288086,0.1067190170288086,3.0,57,4,8,True,2,3,"OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700018,duration=3.756s,ref_count=2,packet_count=39,byte_count=3822,bucket0:packet_count=39,byte_count=3822,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700018,duration=6.982s,ref_count=2,packet_count=107,byte_count=10486,bucket0:packet_count=48,byte_count=4704,bucket1:packet_count=59,byte_count=5782
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700010,duration=4.725s,ref_count=1,packet_count=39,byte_count=3978,bucket0:packet_count=39,byte_count=3978,bucket1:packet_count=0,byte_count=0
+ group_id=700110,duration=4.724s,ref_count=1,packet_count=39,byte_count=3978,bucket0:packet_count=39,byte_count=3978,bucket1:packet_count=0,byte_count=0
+","OFPST_GROUP reply (OF1.3) (xid=0x6):
+ group_id=700010,duration=7.951s,ref_count=1,packet_count=48,byte_count=4896,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=0,byte_count=0
+ group_id=700110,duration=7.950s,ref_count=1,packet_count=106,byte_count=10812,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=58,byte_count=5916
+",True,True,True,True,True,True,True,700018,True,True,68,9,59,5782," group_id=700018,duration=3.756s,ref_count=2,packet_count=39,byte_count=3822,bucket0:packet_count=39,byte_count=3822,bucket1:packet_count=0,byte_count=0"," group_id=700018,duration=6.982s,ref_count=2,packet_count=107,byte_count=10486,bucket0:packet_count=48,byte_count=4704,bucket1:packet_count=59,byte_count=5782",,700110,True,True,67,9,58,5916," group_id=700110,duration=4.724s,ref_count=1,packet_count=39,byte_count=3978,bucket0:packet_count=39,byte_count=3978,bucket1:packet_count=0,byte_count=0"," group_id=700110,duration=7.950s,ref_count=1,packet_count=106,byte_count=10812,bucket0:packet_count=48,byte_count=4896,bucket1:packet_count=58,byte_count=5916",
